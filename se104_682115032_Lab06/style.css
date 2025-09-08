@@ -1,0 +1,114 @@
+/* Global styles */
+body {
+  margin: 0;
+  background: #9ECAD6;
+  color: #333;
+  font-family: 'Karla', sans-serif;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* Try adjusting padding to give more breathing space around header */
+  background: #748DAE;
+  color: #FFEAEA;
+  font-weight: bolder;
+  font-family: 'Quicksand', sans-serif;
+}
+
+header .logo {
+  font-family: 'Quicksand', sans-serif;
+  padding: 1vw;
+  /* Try to work with font size and font weight to make the logo stand out */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  /* Try to work with flexbox properties to adjust spacing */
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li{
+  padding: 1vw;
+}
+
+nav a {
+  text-decoration: none;
+  color: #FFEAEA;
+  font-weight: 700;
+}
+
+nav a:hover {
+  color: #F5CBCB;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  padding: 1vw;
+  /* Try adjusting gap to control spacing between cards */
+}
+
+.card {
+  color: #748DAE;
+  background: #FFEAEA;
+  /* Try to work with padding to give more space inside the card */
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card:hover{
+  transform: scale(1.05,1.05);
+}
+
+.card h2 {
+  font-family: sans-serif;
+  font-weight: bolder;
+}
+
+.card button {
+  background: #748DAE;
+  color: #FFEAEA;
+  border: none;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0.3rem;
+  cursor: pointer;
+  font-family: sans-serif;
+  font-weight: 700;
+}
+
+.card button:hover {
+  background: #9ECAD6;
+  color: #F5CBCB;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1vw;
+  /* Try to work with padding to give more space around footer text */
+  background: #748DAE;
+  color: #FFEAEA;
+}
+
+img{
+  height: 180px;
+  border-radius: 50%;
+}
+
+/* Responsive example */
+@media (max-width: 600px) {
+  nav ul {
+    /* Stack navigation items vertically on small screens */
+    display: flex;
+    flex-direction: column;
+  }
+}
